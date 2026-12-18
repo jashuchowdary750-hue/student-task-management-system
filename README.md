@@ -151,6 +151,15 @@ Add genuine screenshots of the running application:
 - Never upload `.env` files.
 - Never expose MongoDB passwords or JWT secrets.
 - Use environment variables for sensitive credentials.
+- ## Screenshots
+
+![Screenshot 1](Screenshot%202026-12-18%20151825.png)
+
+![Screenshot 2](Screenshot%202026-12-18%20151903.png)
+
+![Screenshot 3](Screenshot%202026-12-18%20151927.png)
+
+![Screenshot 4](Screenshot%202026-12-18%20152026.png)
 
 ## Author
 
