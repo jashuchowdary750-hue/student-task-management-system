@@ -1,6 +1,6 @@
 # TaskFlow – Student Task Management System
 
-A full-stack task manager for students. Users can register, sign in, create tasks, set priorities and due dates, search and filter tasks, mark tasks as completed, and delete tasks.
+A full-stack task manager for students built using the MERN stack. Users can register, sign in, create tasks, set priorities and due dates, search and filter tasks, mark tasks as completed, and delete tasks.
 
 ## Features
 
@@ -20,7 +20,7 @@ A full-stack task manager for students. Users can register, sign in, create task
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB, Mongoose
 - **Authentication:** JWT, bcryptjs
-- **Development Tools:** VS Code, Code0, Git, GitHub
+- **Tools:** VS Code, Code0, Git, GitHub
 
 ## Project Architecture
 
@@ -39,21 +39,27 @@ A full-stack task manager for students. Users can register, sign in, create task
 
 ## Installation
 
-1. Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/jashuchowdary750-hue/student-task-management-system.git
 ```
 
-2. Open the project folder.
+### 2. Open the project folder
 
-3. Install dependencies:
+```bash
+cd student-task-management-system
+```
+
+### 3. Install dependencies
 
 ```bash
 npm run install-all
 ```
 
-4. Create `server/.env` and configure:
+### 4. Configure environment variables
+
+Create a `.env` file inside the `server` folder.
 
 ```env
 PORT=5000
@@ -62,19 +68,23 @@ CLIENT_URL=http://localhost:5173
 JWT_SECRET=your_private_secret
 ```
 
-5. Start the backend:
+Replace the example values with your own credentials. Never upload `.env` to GitHub.
+
+### 5. Start the backend
 
 ```bash
 npm --prefix server run dev
 ```
 
-6. Open another terminal and start the frontend:
+### 6. Start the frontend
+
+Open another terminal:
 
 ```bash
 npm --prefix client run dev
 ```
 
-7. Open the application:
+### 7. Open the application
 
 Frontend: http://localhost:5173
 
@@ -116,13 +126,13 @@ Code0 was used during development to review the backend, database models, and fr
 
 | Activity | What Code0 Helped With | Independent Verification | Outcome |
 |---|---|---|---|
-| Backend/API Review | Reviewed API routes, JWT authentication, MongoDB connection, validation and error handling. | Inspected backend source files and reviewed suggested issues. | Identified security and performance improvements. No files modified. |
+| Backend/API Review | Reviewed API routes, JWT authentication, MongoDB connection, validation and error handling. | Inspected backend source files and reviewed suggestions. | Identified security and performance improvements. No files modified. |
 | Database Review | Reviewed User and Task schemas, password handling, validation and indexes. | Inspected model files and route usage. | Identified database security and optimization improvements. No files modified. |
 | Frontend Review | Reviewed React authentication, task operations, API integration and responsive UI. | Inspected App.jsx, API integration and CSS. | Identified login validation, session handling and UI improvements. No files modified. |
 
 ## Screenshots
 
-Add genuine application screenshots here:
+Add genuine screenshots of the running application:
 
 - Login Page
 - Dashboard
@@ -146,4 +156,4 @@ Add genuine application screenshots here:
 
 **Puchakayala Jashwanth**
 
-Student Task Management System – MERN Stack Project.
+MERN Stack Project – Student Task Management System.
