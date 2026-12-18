@@ -99,3 +99,12 @@ Do not add screenshots until they show the application running on your machine.
 - Run the setup and testing checklist.
 - Complete the Code0 activity table with your real work.
 - Add genuine screenshots and push the source to a **public** repository.
+| Activity | What Code0 helped with | Independent verification | Outcome |
+|---|---|---|---|
+| Backend/API Review | Reviewed API routes, JWT authentication, MongoDB connection, validation and error handling. | Inspected backend source files and reviewed suggested issues. | Identified security and performance improvements. No files modified. |
+| Activity | Code0 assistance | Verified | Outcome |
+|---|---|---|---|
+| Database Review | Reviewed User and Task schemas, password handling, validation and indexes. | Inspected model files and route usage. | Identified security and database optimization improvements. |
+| Activity | Code0 assistance | Independent verification | Outcome |
+|---|---|---|---|
+| Frontend Review | Reviewed React authentication, task operations, API integration and responsive UI. | Inspected App.jsx, API integration and CSS. | Identified login validation, session handling and UI improvements. |
